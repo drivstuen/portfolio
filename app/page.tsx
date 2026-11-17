@@ -1,6 +1,6 @@
-import { siteConfig } from "@/config/site";
-import { title, subtitle } from "@/components/primitives";
-import { GithubIcon } from "@/components/icons";
+import { siteConfig } from "@config";
+import { title, subtitle } from "@components";
+import { Github } from "@icons";
 
 export default function Home() {
   return (
@@ -32,7 +32,7 @@ export default function Home() {
           rel="noopener noreferrer"
           target="_blank"
         >
-          <GithubIcon size={20} />
+          <Github size={20} />
           GitHub
         </a>
       </div>

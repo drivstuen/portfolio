@@ -22,9 +22,11 @@
       "@components": ["./components/index.ts"],
       "@config": ["./config/index.ts"],
       "@types": ["./types/index.ts"],
-      "@icons": ["./icons/index.ts"]
-      // "@/*": ["./*"]
-    }
+      "@icons": ["./icons/index.ts"],
+      "@/styles/globals.css": ["./styles/globals.css"],
+      "@/*": ["./*"]
+    },
+    "target": "ES2017"
   },
   "include": [
     "next-env.d.ts",
