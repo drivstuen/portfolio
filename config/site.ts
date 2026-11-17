@@ -1,8 +1,11 @@
 export type SiteConfig = typeof siteConfig;
 
 export const siteConfig = {
-  name: "Next.js + HeroUI",
-  description: "Make beautiful websites regardless of your design experience.",
+  url: "https://drivstuen.no",
+  name: "Sigurd Drivstuen",
+  webName: "Sigurd Drivstuen | Portfolio",
+  description:
+    "Portfolio website for Sigurd Drivstuen, showcasing projects, skills, and experience in general development.",
   navItems: [
     {
       label: "Home",
@@ -65,5 +68,6 @@ export const siteConfig = {
     docs: "https://heroui.com",
     discord: "https://discord.gg/9b6yyZKmH4",
     sponsor: "https://patreon.com/jrgarciadev",
+    linkedin: "https://www.linkedin.com/in/jrgarciadev/",
   },
 };

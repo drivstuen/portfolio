@@ -1,4 +1,10 @@
+import type { Metadata } from "next";
+
 import { title } from "@components";
+
+export const metadata: Metadata = {
+  title: "Pricing",
+};
 
 export default function PricingPage() {
   return (

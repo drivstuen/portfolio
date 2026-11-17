@@ -7,14 +7,36 @@ import { Navbar } from "@components";
 import { Providers } from "./providers";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteConfig.url),
   title: {
-    default: siteConfig.name,
-    template: `%s - ${siteConfig.name}`,
+    default: `${siteConfig.webName} | Portfolio`,
+    template: `${siteConfig.name} | %s`,
   },
   description: siteConfig.description,
   icons: {
     icon: "/favicon.ico",
   },
+  openGraph: {
+    title: `${siteConfig.webName} | Portfolio`,
+    description: siteConfig.description,
+    url: "/",
+    siteName: `${siteConfig.webName} | Portfolio`,
+    images: [
+      {
+        url: "/og-image.jpeg", // Resolves to https://your-domain.com/og-image.png
+        width: 1280,
+        height: 1280,
+        alt: `${siteConfig.webName} | Portfolio`,
+      },
+    ],
+    type: "website",
+  },
+  // twitter: {
+  //   card: "summary_large_image",
+  //   title: "Your Name | Portfolio",
+  //   description: "Your portfolio description",
+  //   images: ["/og-image.png"],
+  // },
 };
 
 export const viewport: Viewport = {

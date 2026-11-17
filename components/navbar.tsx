@@ -5,7 +5,15 @@ import { Button, Kbd, Link, TextField, InputGroup } from "@heroui/react";
 import NextLink from "next/link";
 import clsx from "clsx";
 import { siteConfig } from "@config";
-import { Twitter, Github, Discord, HeartFilled, Search, Logo } from "@icons";
+import {
+  Twitter,
+  Github,
+  Discord,
+  HeartFilled,
+  Search,
+  Logo,
+  Linkedin,
+} from "@icons";
 
 import { ThemeSwitch } from "./theme-switch";
 
@@ -55,6 +63,14 @@ export function Navbar() {
         </div>
 
         <div className="hidden sm:flex items-center gap-2">
+          <Link
+            aria-label="Linkedin"
+            href={siteConfig.links.linkedin}
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            <Linkedin className="text-muted" />
+          </Link>
           <Link
             aria-label="Twitter"
             href={siteConfig.links.twitter}
