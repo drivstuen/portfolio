@@ -18,14 +18,14 @@ export default function Home() {
       </div>
 
       <div className="flex gap-3">
-        <a
+        {/* <a
           className="button button--primary button--md rounded-full"
           href={siteConfig.links.docs}
           rel="noopener noreferrer"
           target="_blank"
         >
           Documentation
-        </a>
+        </a> */}
         <a
           className="button button--tertiary button--md rounded-full"
           href={siteConfig.links.github}

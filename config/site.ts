@@ -5,7 +5,7 @@ export const siteConfig = {
   name: "Sigurd Drivstuen",
   webName: "Sigurd Drivstuen | Portfolio",
   description:
-    "Portfolio website for Sigurd Drivstuen, showcasing projects, skills, and experience in general development.",
+    "Software developer building web applications and REST APIs with TypeScript, React, Next.js, and Go.",
   navItems: [
     {
       label: "Home",
@@ -63,11 +63,7 @@ export const siteConfig = {
     },
   ],
   links: {
-    github: "https://github.com/heroui-inc/heroui",
-    twitter: "https://twitter.com/hero_ui",
-    docs: "https://heroui.com",
-    discord: "https://discord.gg/9b6yyZKmH4",
-    sponsor: "https://patreon.com/jrgarciadev",
-    linkedin: "https://www.linkedin.com/in/jrgarciadev/",
+    github: "https://github.com/Sigdriv",
+    linkedin: "https://www.linkedin.com/in/sigurd-drivstuen/",
   },
 };
