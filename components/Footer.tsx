@@ -8,7 +8,7 @@ export function Footer() {
   const socialLinks = [
     {
       label: "GitHub",
-      href: siteConfig.links.github,
+      href: siteConfig.links.githubPrivate,
       icon: <Github size={20} />,
     },
     {
@@ -69,6 +69,22 @@ export function Footer() {
                     {social.icon}
                   </Link>
                 ))}
+              </div>
+            </div>
+
+            <div className="space-y-3">
+              <p className="text-xs font-semibold tracking-wider uppercase opacity-50">
+                Contact
+              </p>
+
+              <div className="-ml-2 flex items-center gap-1">
+                <Link
+                  aria-label="Email"
+                  href="mailto:sigurd@drivstuen.no"
+                  variant="icon"
+                >
+                  sigurd@drivstuen.no
+                </Link>
               </div>
             </div>
           </div>

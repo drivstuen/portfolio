@@ -6,64 +6,30 @@ export const siteConfig = {
   webName: "Sigurd Drivstuen | Portfolio",
   description:
     "Software developer building web applications and REST APIs with TypeScript, React, Next.js, and Go.",
+  basedIn: "Trondheim, Norway",
   navItems: [
-    {
-      label: "Home",
-      href: "/",
-    },
-    {
-      label: "Docs",
-      href: "/docs",
-    },
-    {
-      label: "Pricing",
-      href: "/pricing",
-    },
-    {
-      label: "Blog",
-      href: "/blog",
-    },
-    {
-      label: "About",
-      href: "/about",
-    },
-  ],
-  navMenuItems: [
-    {
-      label: "Profile",
-      href: "/profile",
-    },
-    {
-      label: "Dashboard",
-      href: "/dashboard",
-    },
     {
       label: "Projects",
       href: "/projects",
     },
     {
-      label: "Team",
-      href: "/team",
+      label: "About Me",
+      href: "/about",
+    },
+  ],
+  navMenuItems: [
+    {
+      label: "Projects",
+      href: "/projects",
     },
     {
-      label: "Calendar",
-      href: "/calendar",
-    },
-    {
-      label: "Settings",
-      href: "/settings",
-    },
-    {
-      label: "Help & Feedback",
-      href: "/help-feedback",
-    },
-    {
-      label: "Logout",
-      href: "/logout",
+      label: "About Me",
+      href: "/about",
     },
   ],
   links: {
-    github: "https://github.com/Sigdriv",
+    githubPrivate: "https://github.com/Sigdriv",
+    githubOrganization: "https://github.com/drivstuen",
     linkedin: "https://www.linkedin.com/in/sigurd-drivstuen/",
   },
-};
+} as const;

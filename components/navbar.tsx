@@ -5,9 +5,10 @@ import { Link } from "@heroui/react";
 import NextLink from "next/link";
 import clsx from "clsx";
 import { siteConfig } from "@config";
-import { Github, Logo, Linkedin } from "@icons";
+import { Github, Linkedin } from "@icons";
 
 import { ThemeSwitch } from "./theme-switch";
+import { Avatar } from "./Avatar";
 
 export function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -17,22 +18,22 @@ export function Navbar() {
       <header className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-6">
         <div className="flex items-center gap-4">
           <NextLink className="flex items-center gap-1" href="/">
-            <Logo />
+            <Avatar alt="Sigurd Drivstuen" fallback="SD" src="/og-image.jpeg" />
 
-            <p className="font-bold text-inherit">ACME</p>
+            <p className="font-bold text-inherit">Sigurd Drivstuen</p>
           </NextLink>
 
           <ul className="hidden lg:flex gap-4 ml-2">
-            {siteConfig.navItems.map((item) => (
-              <li key={item.href}>
+            {siteConfig.navItems.map(({ href, label }) => (
+              <li key={href}>
                 <NextLink
                   className={clsx(
                     "text-foreground hover:text-accent transition-colors",
                     "data-[active=true]:text-accent data-[active=true]:font-medium",
                   )}
-                  href={item.href}
+                  href={href}
                 >
-                  {item.label}
+                  {label}
                 </NextLink>
               </li>
             ))}
@@ -42,7 +43,7 @@ export function Navbar() {
         <div className="hidden sm:flex items-center gap-2">
           <Link
             aria-label="Github"
-            href={siteConfig.links.github}
+            href={siteConfig.links.githubPrivate}
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -64,7 +65,7 @@ export function Navbar() {
         <div className="flex sm:hidden items-center gap-2">
           <Link
             aria-label="Github"
-            href={siteConfig.links.github}
+            href={siteConfig.links.githubPrivate}
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -108,20 +109,20 @@ export function Navbar() {
       {isMenuOpen && (
         <div className="border-t border-separator sm:hidden">
           <ul className="flex flex-col gap-2 px-4 pb-4">
-            {siteConfig.navMenuItems.map((item, index) => (
-              <li key={`${item.label}-${index}`}>
+            {siteConfig.navMenuItems.map(({ label }, index) => (
+              <li key={`${label}-${index}`}>
                 <Link
                   className={clsx(
                     "block py-2 text-lg no-underline",
-                    index === 2
-                      ? "text-accent"
-                      : index === siteConfig.navMenuItems.length - 1
-                        ? "text-danger"
-                        : "text-foreground",
+                    // index === 2
+                    //   ? "text-accent"
+                    //   : index === siteConfig.navMenuItems.length - 1
+                    //     ? "text-danger"
+                    //     : "text-foreground",
                   )}
                   href="#"
                 >
-                  {item.label}
+                  {label}
                 </Link>
               </li>
             ))}

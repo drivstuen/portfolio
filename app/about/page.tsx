@@ -1,11 +1,9 @@
-import { BioSection, title } from "@components";
+import { BioSection } from "@components";
+
+export const metadata = {
+  title: "About",
+};
 
 export default function AboutPage() {
-  return (
-    <div>
-      {/* <h1 className={title()}>About</h1> */}
-
-      <BioSection />
-    </div>
-  );
+  return <BioSection />;
 }

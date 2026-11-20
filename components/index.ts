@@ -1,5 +1,6 @@
-export { subtitle, title } from "./primitives";
-export { Navbar } from "./navbar";
+export { BioSection } from "./BioSection/BioSection";
 export { Footer } from "./Footer";
 export { Link } from "./Link";
-export { BioSection } from "./BioSection";
+export { Navbar } from "./navbar";
+export { subtitle, title } from "./primitives";
+export { ToggleButtonGroup } from "./ToggleButtonGroup/ToggleButtonGroup";

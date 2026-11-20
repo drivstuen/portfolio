@@ -1,50 +1,65 @@
+import NextLink from "next/link";
 import { siteConfig } from "@config";
 import { title, subtitle } from "@components";
 import { Github } from "@icons";
 
 export default function Home() {
+  const projectsHref =
+    siteConfig.navItems.find(({ label }) => label === "Projects")?.href ||
+    "/projects";
+  const aboutHref =
+    siteConfig.navItems.find(({ label }) => label === "About Me")?.href ||
+    "/about";
+
   return (
-    <section className="flex flex-col items-center justify-center gap-4 py-8 md:py-10">
+    <section className="flex flex-col items-center justify-center gap-8 py-8 md:py-10">
       <div className="inline-block max-w-xl text-center justify-center">
-        <span className={title()}>Make&nbsp;</span>
-        <span className={title({ color: "blue" })}>beautiful&nbsp;</span>
+        <span className={title()}>Sigurd Drivstuen</span>
+
         <br />
-        <span className={title()}>
-          websites regardless of your design experience.
-        </span>
+
         <div className={subtitle({ class: "mt-4" })}>
-          Beautiful, fast and modern React UI library.
+          Full-stack developer based in {siteConfig.basedIn}
         </div>
       </div>
 
-      <div className="flex gap-3">
-        {/* <a
-          className="button button--primary button--md rounded-full"
-          href={siteConfig.links.docs}
-          rel="noopener noreferrer"
-          target="_blank"
-        >
-          Documentation
-        </a> */}
-        <a
-          className="button button--tertiary button--md rounded-full"
-          href={siteConfig.links.github}
-          rel="noopener noreferrer"
-          target="_blank"
-        >
-          <Github size={20} />
-          GitHub
-        </a>
-      </div>
+      <div className="flex flex-col items-center gap-4 ">
+        <div className="flex gap-3">
+          <NextLink
+            className="button button--primary button--lg rounded-full"
+            href={projectsHref}
+          >
+            Projects
+          </NextLink>
 
-      <div className="mt-8">
-        <div className="flex items-center gap-2 rounded-xl bg-surface shadow-surface px-4 py-2">
-          <pre className="text-sm  font-mediumfont-mono">
-            Get started by editing{" "}
-            <code className="px-2 py-1 h-fit font-mono font-normal inline whitespace-nowrap rounded-sm bg-accent/20 text-accent text-sm">
-              app/page.tsx
-            </code>
-          </pre>
+          <NextLink
+            className="button button--outline button--lg rounded-full"
+            href={aboutHref}
+          >
+            About Me
+          </NextLink>
+        </div>
+
+        <div className="flex gap-3">
+          <a
+            className="button button--tertiary button--md rounded-full"
+            href={siteConfig.links.githubPrivate}
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            <Github size={20} />
+            Personal GitHub
+          </a>
+
+          <a
+            className="button button--tertiary button--md rounded-full"
+            href={siteConfig.links.githubOrganization}
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            <Github size={20} />
+            Organization GitHub (drivstuen)
+          </a>
         </div>
       </div>
     </section>

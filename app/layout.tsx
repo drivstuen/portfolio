@@ -9,7 +9,7 @@ import { Providers } from "./providers";
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.webName} | Portfolio`,
+    default: siteConfig.webName,
     template: `${siteConfig.name} | %s`,
   },
   description: siteConfig.description,
@@ -17,16 +17,16 @@ export const metadata: Metadata = {
     icon: "/favicon.ico",
   },
   openGraph: {
-    title: `${siteConfig.webName} | Portfolio`,
+    title: siteConfig.webName,
     description: siteConfig.description,
     url: "/",
-    siteName: `${siteConfig.webName} | Portfolio`,
+    siteName: siteConfig.webName,
     images: [
       {
         url: "/og-image.jpeg", // Resolves to https://your-domain.com/og-image.png
         width: 1280,
         height: 1280,
-        alt: `${siteConfig.webName} | Portfolio`,
+        alt: siteConfig.webName,
       },
     ],
     type: "website",
@@ -46,11 +46,11 @@ export const viewport: Viewport = {
   ],
 };
 
-export default function RootLayout({
-  children,
-}: {
+interface Props {
   children: React.ReactNode;
-}) {
+}
+
+export default async function RootLayout({ children }: Props) {
   return (
     <html suppressHydrationWarning lang="en">
       <head />

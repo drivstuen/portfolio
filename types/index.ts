@@ -1,5 +1,3 @@
-import { SVGProps } from "react";
-
-export type IconSvgProps = SVGProps<SVGSVGElement> & {
-  size?: number;
-};
+export type { Project, ProjectCategory } from "./projects";
+export { projectCategories } from "./projects";
+export type { IconSvgProps } from "./iconSvg";
