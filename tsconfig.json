@@ -23,6 +23,7 @@
       "@config": ["./config/index.ts"],
       "@types": ["./types/index.ts"],
       "@icons": ["./icons/index.ts"],
+      "@utils": ["./utils/index.ts"],
       "@/styles/globals.css": ["./styles/globals.css"],
       "@/*": ["./*"]
     },

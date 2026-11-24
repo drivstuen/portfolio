@@ -19,7 +19,8 @@ export default function Home() {
         <br />
 
         <div className={subtitle({ class: "mt-4" })}>
-          Full-stack developer based in {siteConfig.basedIn}
+          Full-stack developer at Trondheim kommune, building web applications
+          and Go APIs in {siteConfig.basedIn}.
         </div>
       </div>
 
@@ -40,9 +41,9 @@ export default function Home() {
           </NextLink>
         </div>
 
-        <div className="flex gap-3">
+        <div className="flex flex-col gap-3 sm:flex-row">
           <a
-            className="button button--tertiary button--md rounded-full"
+            className="button button--tertiary button--md w-full justify-center rounded-full sm:w-auto"
             href={siteConfig.links.githubPrivate}
             rel="noopener noreferrer"
             target="_blank"
@@ -52,7 +53,7 @@ export default function Home() {
           </a>
 
           <a
-            className="button button--tertiary button--md rounded-full"
+            className="button button--tertiary button--md w-full justify-center rounded-full sm:w-auto"
             href={siteConfig.links.githubOrganization}
             rel="noopener noreferrer"
             target="_blank"

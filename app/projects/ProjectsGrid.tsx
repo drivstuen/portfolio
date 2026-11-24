@@ -27,7 +27,7 @@ function formatProjectMonth(projectMonth: string) {
 
   if (Number.isNaN(date.getTime())) return projectMonth;
 
-  return new Intl.DateTimeFormat("no-NB", {
+  return new Intl.DateTimeFormat("en-US", {
     month: "short",
     year: "numeric",
     timeZone: "UTC",
