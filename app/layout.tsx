@@ -57,15 +57,15 @@ export default async function RootLayout({ children }: Props) {
 
       <body
         className={clsx(
-          "min-h-screen text-foreground bg-background font-sans antialiased",
+          "min-h-dvh text-foreground bg-background font-sans antialiased",
           fontSans.variable,
         )}
       >
         <Providers themeProps={{ attribute: "class", enableSystem: true }}>
-          <div className="relative flex flex-col h-screen">
+          <div className="relative flex flex-col min-h-dvh">
             <Navbar />
 
-            <main className="container mx-auto max-w-7xl pt-16 px-6 grow">
+            <main className="container mx-auto max-w-7xl pt-16 pb-16 px-6 grow flex flex-col">
               {children}
             </main>
 

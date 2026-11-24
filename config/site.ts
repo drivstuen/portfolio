@@ -5,7 +5,7 @@ export const siteConfig = {
   name: "Sigurd Drivstuen",
   webName: "Sigurd Drivstuen | Portfolio",
   description:
-    "Software developer building web applications and REST APIs with TypeScript, React, Next.js, and Go.",
+    "Software developer building web applications and REST APIs with TypeScript, React, Next.js, Go, and PostgreSQL and MSSQL.",
   basedIn: "Trondheim, Norway",
   navItems: [
     {
