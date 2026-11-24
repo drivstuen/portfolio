@@ -13,16 +13,17 @@ export type Repo = {
 };
 
 export type Project = {
-  slug: string;
-  title: string;
   badge?: string; // e.g. "Minifagprøve"
-  description: string;
   category: Exclude<ProjectCategory, "All">;
-  liveUrl?: string;
-  isLive: boolean;
-  repos: Repo[];
-  image?: string;
   demoNote?: string;
-  stack: string[];
+  description: string;
+  featured?: boolean;
+  image?: string;
+  isLive: boolean;
+  liveUrl?: string;
   projectMonth: string;
+  repos: Repo[];
+  slug: string;
+  stack: string[];
+  title: string;
 };

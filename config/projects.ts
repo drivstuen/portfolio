@@ -6,6 +6,7 @@ export const projects: Project[] = [
     category: "Full-Stack",
     description:
       "A holiday-rental web application built for Feriehus AS as my trade certification exam (Fagprøve). Powered by a custom Go server that loads property data into an in-memory cache at startup with validated YAML configuration, serving both the Bootstrap frontend and REST endpoints that dynamically populate property listings and detail views.",
+    featured: true,
     isLive: false,
     liveUrl: "https://feriehus.drivstuen.no",
     projectMonth: "2026-05",
