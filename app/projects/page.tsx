@@ -1,32 +1,20 @@
 import type { Metadata } from "next";
 
 import { projects } from "@config";
-import { Project } from "@types";
+import { Eyebrow } from "@components";
 
-import { ProjectsGrid } from "./ProjectsGrid";
-import { getProjectMetadata } from "./utils";
+import { Projects } from "./Projects";
 
 export const metadata: Metadata = {
   title: "Projects",
-  description:
-    "Full-stack, frontend, and backend projects built with Next.js, TypeScript, Go, and PostgreSQL.",
 };
 
 export default async function page() {
-  const projectsUpdated: Project[] = await Promise.all(
-    projects.map(async (project) => {
-      const { isLive, ogImage } = await getProjectMetadata(
-        project.liveUrl ?? "",
-        project.image,
-      );
+  return (
+    <div className="space-y-8">
+      <Eyebrow>Projects</Eyebrow>
 
-      return {
-        ...project,
-        image: ogImage,
-        isLive,
-      };
-    }),
+      <Projects projects={projects} />
+    </div>
   );
-
-  return <ProjectsGrid projects={projectsUpdated} />;
 }

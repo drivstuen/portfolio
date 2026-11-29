@@ -70,6 +70,7 @@ export const projects: Project[] = [
     description:
       "A full-stack blogging platform for publishing and browsing articles, authors, and tags alongside a statistics view. Built for my pre-vocational exam (Minifagprøve), it pairs a type-safe, schema-validated web client with a custom Go REST API, relational persistence, and multi-stage Docker deployment via Cloudflare Tunnel.",
     isLive: false,
+    featured: true,
     liveUrl: "https://golb.drivstuen.no",
     projectMonth: "2025-12",
     repos: [

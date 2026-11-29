@@ -2,7 +2,7 @@ import type { Experience, StackExperience } from "@types";
 
 export const experience: Experience[] = [
   {
-    program: "Full-Stack Developer (Part-Time Rmote)",
+    program: "Full-Stack Developer (Part-Time Remote)",
     organization: "Trondheim kommune",
     startDate: "2026-08",
     present: true,
@@ -15,7 +15,7 @@ export const experience: Experience[] = [
     startDate: "2026-06",
     endDate: "2026-08",
     detail:
-      "Building and maintaining end-to-end web applications, backend APIs, and relational data models. Transitioned from full-time employment to a part-time hybrid schedule while completing engineering preparatory studies.",
+      "Developed full-stack internal applications and REST APIs using TypeScript, React, Go, and SQL. Focused on building scalable and maintainable applications with clean code practices.",
   },
   {
     program: "IT Developer Apprentice (Lærling)",
@@ -37,7 +37,7 @@ export const education: Experience[] = [
       "Mathematics, physics, and engineering fundamentals preparing for a bachelor's degree in engineering.",
   },
   {
-    program: "Trade Certificate (Fagbrev) — IT Developer",
+    program: "Trade Certificate (Fagbrev) – IT Developer",
     organization: "Trondheim kommune",
     startDate: "2026-05",
     detail:
@@ -57,7 +57,7 @@ export const education: Experience[] = [
     endDate: "2023-06",
     startDate: "2022-08",
     detail:
-      "Foundational studies in software development, and media production.",
+      "Foundational studies in software development and media production.",
   },
 ] as const;
 

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { Chip } from "@heroui/react";
 import { education, experience, siteConfig, stackGroups } from "@config";
+import { Eyebrow } from "@components";
 
 import { Info } from "./Info";
 
@@ -14,12 +15,9 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <div className="space-y-8">
-      <p className="font-mono text-xs uppercase tracking-widest text-zinc-500">
-        About
-      </p>
+      <Eyebrow>About</Eyebrow>
 
       <div className="grid grid-cols-1 items-start gap-y-8 lg:grid-cols-[1.35fr_1fr] lg:gap-x-10">
-        {/* 1. Bio (Mobile: 1st | Desktop: Col 1, Row 1) */}
         <div className="space-y-4 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300 sm:text-base lg:col-start-1">
           <p>
             I&apos;m Sigurd, a software developer based in {siteConfig.basedIn}.
@@ -45,7 +43,6 @@ export default function AboutPage() {
           </p>
         </div>
 
-        {/* 2. Focus & Stack (Mobile: 2nd | Desktop: Col 2, Sticky Sidebar) */}
         <aside className="space-y-5 rounded-2xl border border-zinc-200/80 bg-zinc-50/70 p-6 dark:border-zinc-800/80 dark:bg-zinc-900/50 lg:sticky lg:top-24 lg:col-start-2 lg:row-start-1 lg:row-span-3">
           <div>
             <h2 className="text-sm font-semibold text-zinc-900 dark:text-zinc-100">

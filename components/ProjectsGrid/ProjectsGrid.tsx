@@ -16,10 +16,11 @@ import { Github } from "@icons";
 import { ToggleButtonGroup } from "@components";
 import Image from "next/image";
 
-import { filterProjects } from "./utils";
+import { filterProjects } from "../../app/projects/utils";
 
 interface Props {
   projects: Project[];
+  disableFilter?: boolean;
 }
 
 function formatProjectMonth(projectMonth: string) {
@@ -34,7 +35,7 @@ function formatProjectMonth(projectMonth: string) {
   }).format(date);
 }
 
-export function ProjectsGrid({ projects }: Props) {
+export function ProjectsGrid({ projects, disableFilter }: Props) {
   const [selectedCategory, setSelectedCategory] =
     useState<ProjectCategory>("All");
 
@@ -63,13 +64,15 @@ export function ProjectsGrid({ projects }: Props) {
 
   return (
     <div className="space-y-8">
-      <div className="w-full max-w-md">
-        <ToggleButtonGroup
-          options={categoryOptions}
-          selected={selectedCategory}
-          onChange={setSelectedCategory}
-        />
-      </div>
+      {!disableFilter && (
+        <div className="w-full max-w-md">
+          <ToggleButtonGroup
+            options={categoryOptions}
+            selected={selectedCategory}
+            onChange={setSelectedCategory}
+          />
+        </div>
+      )}
 
       {/* Empty Filter State */}
       {visibleProjects.length === 0 && (
@@ -92,7 +95,7 @@ export function ProjectsGrid({ projects }: Props) {
         </div>
       )}
 
-      {visibleProjects.length > 1 && (
+      {visibleProjects.length >= 1 && (
         /* Projects Grid */
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {visibleProjects.map(

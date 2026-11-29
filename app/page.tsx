@@ -1,9 +1,11 @@
 import NextLink from "next/link";
-import { siteConfig } from "@config";
+import { projects, siteConfig } from "@config";
 import { title, subtitle } from "@components";
 import { Github } from "@icons";
 
-export default function Home() {
+import { Projects } from "./projects/Projects";
+
+export default async function Home() {
   const projectsHref =
     siteConfig.navItems.find(({ label }) => label === "Projects")?.href ||
     "/projects";
@@ -63,6 +65,13 @@ export default function Home() {
           </a>
         </div>
       </div>
+
+      <Projects
+        disableFilter
+        projects={
+          projects.filter(({ featured }) => !!featured) || projects.slice(0, 3)
+        }
+      />
     </section>
   );
 }

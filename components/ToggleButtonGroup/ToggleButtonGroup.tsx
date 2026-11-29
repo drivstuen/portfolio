@@ -22,8 +22,8 @@ export function ToggleButtonGroup<T extends string>({
 }: Props<T>) {
   return (
     <HeroToggleButtonGroup
-      fullWidth
       isDetached
+      className="flex-wrap"
       selectedKeys={[selected]}
       onSelectionChange={(value) => {
         const next = Array.from(value)[0] as T;
@@ -33,7 +33,7 @@ export function ToggleButtonGroup<T extends string>({
     >
       {options.map(({ label, value }, index) => (
         <ToggleButton key={value} aria-label={label} id={value}>
-          {index > 1 && <ToggleButtonGroupSeparator />}
+          {index > 0 && <ToggleButtonGroupSeparator />}
           {label}
         </ToggleButton>
       ))}
