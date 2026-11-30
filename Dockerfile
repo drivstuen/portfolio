@@ -12,7 +12,7 @@ RUN \
   fi
 
 # 2. Build Next.js application (including SSR) for target platform (linux/arm64)
-FROM --platform=$TARGETPLATFORM node:22-alpine AS builder
+FROM node:22-alpine AS builder
 WORKDIR /app
 RUN apk add --no-cache libc6-compat
 COPY --from=deps /app/node_modules ./node_modules
@@ -21,7 +21,11 @@ COPY . .
 ARG BUILD_TIMESTAMP
 ENV BUILD_TIMESTAMP=${BUILD_TIMESTAMP}
 ENV NEXT_TELEMETRY_DISABLED=1
-# Add build-time NEXT_PUBLIC_* args here if your app requires them during `next build`
+
+# Ensure ARM64 musl native binary for lightningcss/Tailwind is present for the build
+RUN yarn add -W -D lightningcss-linux-arm64-musl --ignore-scripts 2>/dev/null || \
+    yarn add --no-save lightningcss-linux-arm64-musl --ignore-scripts || true
+
 RUN \
   if [ -f yarn.lock ]; then yarn run build; \
   elif [ -f package-lock.json ]; then npm run build; \
@@ -30,7 +34,7 @@ RUN \
   fi
 
 # 3. Production runtime image for target platform (linux/arm64)
-FROM --platform=$TARGETPLATFORM node:22-alpine AS runner
+FROM node:22-alpine AS runner
 WORKDIR /app
 
 ENV NODE_ENV=production
