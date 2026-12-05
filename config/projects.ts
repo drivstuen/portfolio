@@ -175,6 +175,23 @@ export const projects: Project[] = [
     title: "Next.js Auth",
   },
   {
+    category: "Backend",
+    description:
+      "A school project built with Pythin and SQLite. Features a terminal based interface for managing a restaurant's orders and menu items.",
+    image: "/projects/burgerQueen.png",
+    isLive: false,
+    projectMonth: "2023-12",
+    repos: [
+      {
+        label: "Source",
+        url: "https://github.com/Sigdriv/BURGER-QUEEN",
+      },
+    ],
+    slug: "burger-queen",
+    stack: ["python", "sqlite"],
+    title: "Burger Queen",
+  },
+  {
     category: "Frontend",
     description:
       "An interactive Norwegian election guide that helps users find their political alignment based on their answers to a series of questions built as a VG2 group project.",
