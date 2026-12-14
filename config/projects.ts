@@ -177,7 +177,7 @@ export const projects: Project[] = [
   {
     category: "Backend",
     description:
-      "A school project built with Pythin and SQLite. Features a terminal based interface for managing a restaurant's orders and menu items.",
+      "A school project built with Python and SQLite. Features a terminal based interface for managing a restaurant's orders and menu items.",
     image: "/projects/burgerQueen.png",
     isLive: false,
     projectMonth: "2023-12",

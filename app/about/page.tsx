@@ -48,6 +48,7 @@ export default function AboutPage() {
             <h2 className="text-sm font-semibold text-zinc-900 dark:text-zinc-100">
               Focus &amp; Stack
             </h2>
+
             <p className="mt-0.5 text-xs text-zinc-500 dark:text-zinc-400">
               Technologies I work with
             </p>
