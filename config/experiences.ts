@@ -5,7 +5,7 @@ export const experience: Experience[] = [
     program: "Full-Stack Developer (Part-Time Remote)",
     organization: "Trondheim kommune",
     startDate: "2026-08",
-    present: true,
+    endDate: "2026-12",
     detail:
       "Building and maintaining end-to-end web applications, backend APIs, and relational data models. Transitioned from full-time employment to a part-time hybrid schedule while completing engineering preparatory studies.",
   },
